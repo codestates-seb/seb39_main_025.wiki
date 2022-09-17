@@ -12,7 +12,7 @@
 
 ## 🤝 Rules
 
-- [그라운드 룰]()
+- [그라운드 룰](https://github.com/codestates-seb/seb39_main_025/wiki/그라운드-룰)
 - [PR]()
 - [코딩 컨벤션]()
 
