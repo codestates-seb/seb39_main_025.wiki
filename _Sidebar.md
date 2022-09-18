@@ -5,7 +5,6 @@
 - [DB 모델링]()
 - [기술 선정 이유]()
 - [Feature list]()
-- [화면 명세서]()
 - [프로젝트 구동 방법]()
 - [기술 특장점]()
 - [주요 기능 소개]()
@@ -21,3 +20,4 @@
 ## 📚 Documents
 
 - [클라이언트 파일구조](https://github.com/codestates-seb/seb39_main_025/wiki/fe-folder-structure)
+- [피그마 프로토타입](https://www.figma.com/file/XoTMxUbu35PTQtPLSXRdvb/main-project-design?node-id=0%3A1)
