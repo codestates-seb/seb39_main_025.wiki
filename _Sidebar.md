@@ -20,4 +20,4 @@
 
 ## 📚 Documents
 
-- [클라이언트 파일구조]()
+- [클라이언트 파일구조](https://github.com/codestates-seb/seb39_main_025/wiki/fe-folder-structure)
