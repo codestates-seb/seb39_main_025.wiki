@@ -12,7 +12,6 @@
 ## 🤝 Rules
 
 - [그라운드 룰](https://github.com/codestates-seb/seb39_main_025/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [브랜칭](https://github.com/codestates-seb/seb39_main_025/wiki/branching)
 - [이슈](https://github.com/codestates-seb/seb39_main_025/wiki/issue)
 - [칸반보드](https://github.com/codestates-seb/seb39_main_025/wiki/kanban)
 - [PR](https://github.com/codestates-seb/seb39_main_025/wiki/pr-rule)
@@ -30,7 +29,7 @@
 구현 1주차 - 22.09.19 ~ 22.09.23
 </summary>
 
-- [9.19 월]()
+- [9.19 월](https://github.com/codestates-seb/seb39_main_025/wiki/0919)
 - [9.20 화]()
 - [9.21 수]()
 - [9.22 목]()
