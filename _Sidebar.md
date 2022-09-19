@@ -22,6 +22,7 @@
 
 - [클라이언트 파일구조](https://github.com/codestates-seb/seb39_main_025/wiki/fe-folder-structure)
 - [피그마 프로토타입](https://www.figma.com/file/XoTMxUbu35PTQtPLSXRdvb/main-project-design?node-id=0%3A1)
+- [레퍼런스 아카이브](https://github.com/codestates-seb/seb39_main_025/wiki/reference)
 
 ## ✍️ 데일리 스크럼
 
