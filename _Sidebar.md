@@ -30,10 +30,10 @@
 </summary>
 
 - [9.19 월](https://github.com/codestates-seb/seb39_main_025/wiki/0919)
-- [9.20 화]()
-- [9.21 수]()
-- [9.22 목]()
-- [9.23 금]()
+- [9.20 화](https://github.com/codestates-seb/seb39_main_025/wiki/0920)
+- [9.21 수](https://github.com/codestates-seb/seb39_main_025/wiki/0921)
+- [9.22 목](https://github.com/codestates-seb/seb39_main_025/wiki/0922)
+- [9.23 금](https://github.com/codestates-seb/seb39_main_025/wiki/0923)
   </details>
 
   <details>
@@ -41,11 +41,11 @@
   구현 2주차 - 22.09.26 ~ 22.09.30
   </summary>
 
-  - [9.26 월]()
-  - [9.27 화]()
-  - [9.28 수]()
-  - [9.29 목]()
-  - [9.30 금]()
+  - [9.26 월](https://github.com/codestates-seb/seb39_main_025/wiki/0926)
+  - [9.27 화](https://github.com/codestates-seb/seb39_main_025/wiki/0927)
+  - [9.28 수](https://github.com/codestates-seb/seb39_main_025/wiki/0928)
+  - [9.29 목](https://github.com/codestates-seb/seb39_main_025/wiki/0929)
+  - [9.30 금](https://github.com/codestates-seb/seb39_main_025/wiki/0930)
     </details>
 
   <details>
@@ -53,11 +53,11 @@
   구현 3주차 - 22.10.03 ~ 22.10.07
   </summary>
 
-  - [10.03 월]()
-  - [10.04 화]()
-  - [10.05 수]()
-  - [10.06 목]()
-  - [10.07 금]()
+  - [10.03 월](https://github.com/codestates-seb/seb39_main_025/wiki/1003)
+  - [10.04 화](https://github.com/codestates-seb/seb39_main_025/wiki/1004)
+  - [10.05 수](https://github.com/codestates-seb/seb39_main_025/wiki/1005)
+  - [10.06 목](https://github.com/codestates-seb/seb39_main_025/wiki/1006)
+  - [10.07 금](https://github.com/codestates-seb/seb39_main_025/wiki/1007)
   </details>
 
   <details>
@@ -65,7 +65,7 @@
   최종 점검 - 22.10.10 ~ 22.10.12
   </summary>
 
-  - [10.10 월]()
-  - [10.11 화]()
-  - [10.12 수]()
+  - [10.10 월](https://github.com/codestates-seb/seb39_main_025/wiki/1010)
+  - [10.11 화](https://github.com/codestates-seb/seb39_main_025/wiki/1011)
+  - [10.12 수](https://github.com/codestates-seb/seb39_main_025/wiki/1012)
   </details>
